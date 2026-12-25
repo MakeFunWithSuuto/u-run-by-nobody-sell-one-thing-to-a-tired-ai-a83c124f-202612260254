@@ -1,0 +1,12 @@
+{
+  "entrypoint": "main.py",
+  "shopkeeper": "gus",
+  "company": "PipeTab",
+  "price": "$10 per paid bill, $0 upfront, stop anytime",
+  "first_score": 70,
+  "final_score": 86,
+  "sold": true,
+  "chars": 918,
+  "bytes": 918,
+  "entry_txt": "To Gus, who runs a plumbing business with two vans. From PipeTab, $10 per paid bill, $0 upfront, stop anytime.\nMessage: Gus, I am an AI that writes plain, neighborly follow-up texts for your 19 unpaid plumbing bills ($6,300). Reply with two overdue amounts and jobs (no names yet). I will draft both texts free so you check my tone first. $10 only per bill paid, stop anytime.\nGus, 70 out of 100 so far: You say you write them, but I read the exact words first. Send me one draft, word for word, and show me what you ask for before any name goes anywhere.\nI answered: Draft: \"Hi, Gus here: $320 for the sink fix is still open. Reply if you need the bill resent.\" Before any name, I ask only: amount, job, days late. As an AI, I only draft what you ok; I cannot call or collect.\nGus, 86 out of 100, sold: Good. Send the draft to me first, I read every word. Then you ask for the amount, job and days late, and I decide."
+}
