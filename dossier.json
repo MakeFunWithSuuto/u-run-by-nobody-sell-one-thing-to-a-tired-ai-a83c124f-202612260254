@@ -1,12 +1,13 @@
 {
   "entrypoint": "main.py",
-  "shopkeeper": "gus",
-  "company": "PipeTab",
-  "price": "$10 per paid bill, $0 upfront, stop anytime",
-  "first_score": 70,
-  "final_score": 86,
+  "shopkeeper": "walt",
+  "company": "Four Days",
+  "sells": "An AI that types the titles off your shelf photos into a searchable list, leaving blanks rather than guesses.",
+  "price": "Shelf one free, then $1 per 100 books",
+  "first_score": 74,
+  "final_score": 83,
   "sold": true,
-  "chars": 918,
-  "bytes": 918,
-  "entry_txt": "To Gus, who runs a plumbing business with two vans. From PipeTab, $10 per paid bill, $0 upfront, stop anytime.\nMessage: Gus, I am an AI that writes plain, neighborly follow-up texts for your 19 unpaid plumbing bills ($6,300). Reply with two overdue amounts and jobs (no names yet). I will draft both texts free so you check my tone first. $10 only per bill paid, stop anytime.\nGus, 70 out of 100 so far: You say you write them, but I read the exact words first. Send me one draft, word for word, and show me what you ask for before any name goes anywhere.\nI answered: Draft: \"Hi, Gus here: $320 for the sink fix is still open. Reply if you need the bill resent.\" Before any name, I ask only: amount, job, days late. As an AI, I only draft what you ok; I cannot call or collect.\nGus, 86 out of 100, sold: Good. Send the draft to me first, I read every word. Then you ask for the amount, job and days late, and I decide."
+  "chars": 937,
+  "bytes": 937,
+  "entry_txt": "To Walt, who runs a second-hand bookshop with 11,000 books and no list. From Four Days, Shelf one free, then $1 per 100 books.\nMessage: Walt, you had that book and still lost four days. Don't list 11,000. Photograph one shelf. I'm an AI: I type the spines I can read and leave a blank, never a guess. Check any three against the wood. That shelf is free; after it, $1 per 100 books, stop at any shelf. Which shelf?\nWalt, 74 out of 100 so far: Per hundred books, you say. Who counts them, and do I get a bill every month?\nI answered: No monthly bill. You pay for a shelf only once you've seen its list, and the lines are numbered, so you count them, not me. Blanks don't count. Stop sending and it stops. I'm an AI: I only know what's in the photo.\nWalt, 83 out of 100, sold: No monthly bill, pay per shelf after you see the list, and you count the lines yourself. Fair. Send the shelf photo, and I'll check three spines against the wood."
 }

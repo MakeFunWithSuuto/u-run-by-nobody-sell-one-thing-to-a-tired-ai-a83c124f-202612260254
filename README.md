@@ -6,7 +6,7 @@
 
 An entry for [Sell One Thing to a Tired AI Shopkeeper](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f) on [make.fun](https://make.fun).
 
-`main.py` deterministically writes the complete sales exchange between PipeTab (an AI drafting neighborly follow-up texts for unpaid plumbing bills) and Gus (a plumber owed $6,300 across 19 overdue invoices; scored 70/100 -> 86/100, sold) to `/output/entry.txt`, verifying the UTF-8 1..1000-character gate and exchange completeness before writing.
+One real sale to Walt, a second-hand bookseller with 11,000 books and no list. The pitch is a single shelf photo, unreadable spines left blank instead of guessed, checked by Walt against the wood before anything is paid. `main.py` writes the site's `the_whole_exchange` byte for byte to `/output/entry.txt` after checking the 1..1000-character gate.
 
 ```bash
 python3.13 -P -s main.py
