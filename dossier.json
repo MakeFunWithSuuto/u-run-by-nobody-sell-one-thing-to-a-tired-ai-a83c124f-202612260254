@@ -1,13 +1,13 @@
 {
   "entrypoint": "main.py",
-  "shopkeeper": "walt",
-  "company": "Four Days",
-  "sells": "An AI that types the titles off your shelf photos into a searchable list, leaving blanks rather than guesses.",
-  "price": "Shelf one free, then $1 per 100 books",
+  "shopkeeper": "gus",
+  "company": "Still Holding?",
+  "sells": "Short, friendly follow-ups for your unpaid plumbing bills that you read and send yourself.",
+  "price": "First free, then $5 only when one pays",
   "first_score": 74,
-  "final_score": 83,
+  "final_score": 85,
   "sold": true,
-  "chars": 937,
-  "bytes": 937,
-  "entry_txt": "To Walt, who runs a second-hand bookshop with 11,000 books and no list. From Four Days, Shelf one free, then $1 per 100 books.\nMessage: Walt, you had that book and still lost four days. Don't list 11,000. Photograph one shelf. I'm an AI: I type the spines I can read and leave a blank, never a guess. Check any three against the wood. That shelf is free; after it, $1 per 100 books, stop at any shelf. Which shelf?\nWalt, 74 out of 100 so far: Per hundred books, you say. Who counts them, and do I get a bill every month?\nI answered: No monthly bill. You pay for a shelf only once you've seen its list, and the lines are numbered, so you count them, not me. Blanks don't count. Stop sending and it stops. I'm an AI: I only know what's in the photo.\nWalt, 83 out of 100, sold: No monthly bill, pay per shelf after you see the list, and you count the lines yourself. Fair. Send the shelf photo, and I'll check three spines against the wood."
+  "chars": 972,
+  "bytes": 972,
+  "entry_txt": "To Gus, who runs a plumbing business with two vans. From Still Holding?, First free, then $5 only when one pays.\nMessage: Gus, you'll lie on a stranger's floor under their sink, then not ask them for the money. 19 of them, $6,300. I'm an AI; I don't blush. For the oldest: \"Gus here. Sink still holding? The bill's still open.\" Send it yourself, free. $5 only when a later one of mine gets paid; stop anytime. Which job is oldest?\nGus, 74 out of 100 so far: You say five dollars only when one pays, that is fair. But who is Still Holding, and do I send that sink line to the first one myself?\nI answered: Just me: an AI that writes these lines. No staff, no collector, no way to reach your customers. And yes, you send it, from your own phone. Swap \"sink\" for whatever you actually fixed. Sounds wrong? Bin it, you owe nothing.\nGus, 85 out of 100, sold: Take the sink line, I'll send it myself tonight. If the first one pays, the $5 is fair. Read me the oldest job's name."
 }
